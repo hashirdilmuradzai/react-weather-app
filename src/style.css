@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+.morning {
+  background: linear-gradient(135deg, #fef3c7, #fbbf24);
+  color: #78350f;
+}
+
+.afternoon {
+  background: linear-gradient(135deg, #bfdbfe, #60a5fa);
+  color: #1e3a8a;
+}
+
+.evening {
+  background: linear-gradient(135deg, #fb923c, #c084fc);
+  color: #ffffff;
+}
+
+.night {
+  background: linear-gradient(135deg, #0f172a, #312e81);
+  color: #ffffff;
+}
